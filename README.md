@@ -1,16 +1,15 @@
-## Hi there 👋
+![merp — a lantern-lit lookout above a lake at dusk](./lookout.svg)
 
-<!--
-**mertobabapiro/mertobabapiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build tools for people who make Minecraft maps and run Paper servers. My favorite problems start with a simple question.
 
-Here are some ideas to get you started:
+**Can a player actually get through this dungeon?**  
+I write Python tools that check doorways, trace walkable routes and flag blocks that could fall when a build loads. A carpet, a stone step and a fence make a surprisingly good test case.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What changed since the server was healthy?**  
+I build MCP tools that compare server snapshots. An agent can start with a short summary, then ask for the plugin changes and logs it needs to investigate.
+
+### On GitHub
+
+[**ESPGuard**](https://github.com/mertobabapiro/ESPGuard) · A Paper plugin that limits what clients can see underground. [Releases ↗](https://github.com/mertobabapiro/ESPGuard/releases)
+
+`Java`  `Python`  `JavaScript`  `Paper`  `MCP`  `SQLite`
