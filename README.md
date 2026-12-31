@@ -18,8 +18,14 @@ The [repaired tower](https://github.com/nemrdev/SchemCheck/blob/main/Pinewatch-f
 
 [**ESPGuard**](https://github.com/nemrdev/ESPGuard) is a Paper plugin for limiting the underground terrain, storage and entity information sent to clients. [Builds and setup notes](https://github.com/nemrdev/ESPGuard/releases)
 
+### How much context do MCP tools waste?
+
+[**mcp-delta**](https://github.com/nemrdev/mcp-delta) is a zero-dependency Python library for progressive disclosure, cursor-based state diffing, and coalescing TTL caches in MCP and AI agent tools (78–95% payload reduction on synthetic multi-server snapshots). [Release v0.1.0](https://github.com/nemrdev/mcp-delta/releases/tag/v0.1.0) · [Examples](https://github.com/nemrdev/mcp-delta/tree/main/examples)
+
 ### Work in other projects
 
+- [Minestom #3478](https://github.com/Minestom/Minestom/pull/3478) · Support component removal (`!component`) in `ArgumentItemStack` (all CI checks passing).
+- [packetevents #1705](https://github.com/retrooper/packetevents/pull/1705) · Preserve `LegacyFlexibleStorage` when resizing pre-1.16 `DataPalette`.
 - [misode.github.io #952](https://github.com/misode/misode.github.io/pull/952) · Keep an image file without a parser from blocking JSON edits in a data pack.
 - [prismarine-schematic #90](https://github.com/PrismarineJS/prismarine-schematic/pull/90) · Restore the browser viewer example.
 - [prismarine-schematic #89](https://github.com/PrismarineJS/prismarine-schematic/pull/89) · Check Sponge v2 round trips across Minecraft versions.
