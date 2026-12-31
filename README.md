@@ -20,7 +20,7 @@ The [repaired tower](https://github.com/nemrdev/SchemCheck/blob/main/Pinewatch-f
 
 ### How much context do MCP tools waste?
 
-[**mcp-delta**](https://github.com/nemrdev/mcp-delta) is a zero-dependency Python library for progressive disclosure, cursor-based state diffing, and coalescing TTL caches in MCP and AI agent tools (78–95% payload reduction on synthetic multi-server snapshots). [Release v0.1.0](https://github.com/nemrdev/mcp-delta/releases/tag/v0.1.0) · [Examples](https://github.com/nemrdev/mcp-delta/tree/main/examples)
+[**mcp-delta**](https://github.com/nemrdev/mcp-delta) is a zero-dependency, PEP 561 typed Python library for progressive disclosure, cursor-based state diffing, and coalescing TTL caches in MCP and AI agent tools (78–95% payload reduction on synthetic multi-server snapshots). [`pip install mcp-delta`](https://pypi.org/project/mcp-delta/) · [Release v0.1.1](https://github.com/nemrdev/mcp-delta/releases/tag/v0.1.1) · [Examples](https://github.com/nemrdev/mcp-delta/tree/main/examples)
 
 ### Work in other projects
 
