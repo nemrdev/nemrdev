@@ -1,22 +1,22 @@
-![merp — a lantern-lit lookout above a lake at dusk](./lookout.svg)
+![nemr — a lantern-lit lookout above a lake at dusk](./lookout.svg)
 
 I build tools for Minecraft map makers and server operators. I like small, reproducible examples you can run without sharing a private world.
 
 ### Can a player get through the build?
 
-[**SchemCheck**](https://github.com/mertobabapiro/SchemCheck) checks a Java Edition schematic before you paste it. The [Pinewatch example](https://github.com/mertobabapiro/SchemCheck/blob/main/Pinewatch.schem) has three misplaced blocks, five findings and a nine-step walking route.
+[**SchemCheck**](https://github.com/nemrdev/SchemCheck) checks a Java Edition schematic before you paste it. The [Pinewatch example](https://github.com/nemrdev/SchemCheck/blob/main/Pinewatch.schem) has three misplaced blocks, five findings and a nine-step walking route.
 
-[Try the offline HTML](https://github.com/mertobabapiro/SchemCheck/releases/latest/download/SchemCheck.html) · [Read the example report](https://github.com/mertobabapiro/SchemCheck/blob/main/Pinewatch.json) · [CLI and guides](https://github.com/mertobabapiro/SchemCheck#command-line)
+[Try the offline HTML](https://github.com/nemrdev/SchemCheck/releases/latest/download/SchemCheck.html) · [Read the example report](https://github.com/nemrdev/SchemCheck/blob/main/Pinewatch.json) · [CLI and guides](https://github.com/nemrdev/SchemCheck#command-line)
 
-The [repaired tower](https://github.com/mertobabapiro/SchemCheck/blob/main/Pinewatch-fixed.schem) keeps the same nine-step route and clears all five findings. Choose **Show repair** in the English interface to compare the two examples.
+The [repaired tower](https://github.com/nemrdev/SchemCheck/blob/main/Pinewatch-fixed.schem) keeps the same nine-step route and clears all five findings. Choose **Show repair** in the English interface to compare the two examples.
 
 ### Where did that function call break?
 
-[**mcfunction-links**](https://github.com/mertobabapiro/mcfunction-links) traces calls through Java data packs. A single typo in a scheduled function can break a chain that starts at a load tag. [See the typo and the fix](https://github.com/mertobabapiro/mcfunction-links#see-the-typo).
+[**mcfunction-links**](https://github.com/nemrdev/mcfunction-links) traces calls through Java data packs. A single typo in a scheduled function can break a chain that starts at a load tag. [See the typo and the fix](https://github.com/nemrdev/mcfunction-links#see-the-typo).
 
 ### What can a client see underground?
 
-[**ESPGuard**](https://github.com/mertobabapiro/ESPGuard) is a Paper plugin for limiting the underground terrain, storage and entity information sent to clients. [Builds and setup notes](https://github.com/mertobabapiro/ESPGuard/releases)
+[**ESPGuard**](https://github.com/nemrdev/ESPGuard) is a Paper plugin for limiting the underground terrain, storage and entity information sent to clients. [Builds and setup notes](https://github.com/nemrdev/ESPGuard/releases)
 
 ### Work in other projects
 
